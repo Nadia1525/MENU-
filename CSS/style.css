@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* COMMON CSS ENDS HERE */
+
+nav{
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid black;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 0 7px;
+    font-size: 15px;
+    font-weight: 700;
+}
+nav ul li a{
+    color: black;
+    transition: 400ms;
+    
+}
+nav ul li:hover > a{
+    color: brown;
+}
+nav ul li .submenu{
+    position:absolute;
+    background-color: white;
+    width:200px;
+    border:1px solid rgb(100, 95, 89);
+    border-top:4px solid brown;
+    margin-top:80px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 400ms;
+}
+nav ul li:hover > .submenu{
+    opacity: 1;
+    visibility: visible;
+    margin-top:20px;
+    
+}
+
+
+
+nav ul li .submenu li{
+    display: block;
+    border-bottom:1px solid rgb(100, 95, 89) ;
+
+}
+
+nav ul li .submenu a{
+    padding:6px 0;
+    display:block ;
+}
+nav ul li .submenu li .submenu{
+    left:100%;
+    top:0;
+}
+
+
+
+
